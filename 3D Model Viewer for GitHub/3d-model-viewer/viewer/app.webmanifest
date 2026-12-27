@@ -1,1 +1,0 @@
-{ "name": "3D Model Viewer", "short_name": "3D Viewer", "start_url": "/", "display": "standalone", "background_color": "#2a2638", "theme_color": "#2a2638", "icons": [{ "src": "/icon.png", "sizes": "512x512", "type": "image/png" }] }
